@@ -1,0 +1,2 @@
+# No third-party dependencies. This toolkit runs on the Python 3.10+
+# standard library only — clone it and run it.
